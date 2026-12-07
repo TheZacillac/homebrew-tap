@@ -1,25 +1,25 @@
 class Seer < Formula
   desc "Interactive CLI for Seer domain name utilities"
   homepage "https://github.com/TheZacillac/seer"
-  version "0.62.0"
+  version "0.63.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TheZacillac/seer/releases/download/v0.62.0/seer-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "9448e97e909e53ae2ea3eb8463071823e04bbeff186675fea68fdf088fcac061"
+      url "https://github.com/TheZacillac/seer/releases/download/v0.63.0/seer-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "a7a1238e9cde181cc0bc77124ee8bff66d014730e05f230e210e070559f775a7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TheZacillac/seer/releases/download/v0.62.0/seer-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "32862ae6d50e525f9b1abd392c43b38586441ebb24bbd70d1fdb85fd0c8928d2"
+      url "https://github.com/TheZacillac/seer/releases/download/v0.63.0/seer-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "05a4a39a791418f3057127da708eafcbcf5baff2e3d41083bec1971edd0b74c5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TheZacillac/seer/releases/download/v0.62.0/seer-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5683d19a305fcf6b542cf1a415ef6a1fbb856b16ec5db7fc58ac7cb6736eb67f"
+      url "https://github.com/TheZacillac/seer/releases/download/v0.63.0/seer-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1c9ba841d68f5d2451e20bf24f7bf3659fbb2ba322717d705a09543776385399"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TheZacillac/seer/releases/download/v0.62.0/seer-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a3790f512379fb46038329f1696f2c44e9bd75bafd91bec162b8b902cb633cb4"
+      url "https://github.com/TheZacillac/seer/releases/download/v0.63.0/seer-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4dbf25d213fff2d24dd4c744f131784a32b48215aa8230d0179a8bae44814d5a"
     end
   end
   license "MIT"
